@@ -1,0 +1,7 @@
+{
+  "projectName": "horizon-demo-springboot",
+  "projectType": "SpringBoot",
+  "branch": "main",
+  "containerPort": 8080,
+  "healthPath": "/health"
+}
